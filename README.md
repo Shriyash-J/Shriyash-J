@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/dolphin-heade.svg" width="100%" alt="Live Shining Sun, Mountains, Sea and Jumping Dolphins" />
+  <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/dolphin-header.svg" width="100%" alt="Live Shining Sun, Mountains, Sea and Jumping Dolphins" />
 </div>
 
 
