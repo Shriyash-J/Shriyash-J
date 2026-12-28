@@ -1,323 +1,377 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="auto">
   <defs>
-    <!-- Radiant Coastal Sky -->
+    <!-- Rich Atmospheric Sunset Sky -->
     <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#071b33" />
-      <stop offset="35%" stop-color="#124273" />
-      <stop offset="68%" stop-color="#e68a2e" />
-      <stop offset="86%" stop-color="#fde08d" />
-      <stop offset="100%" stop-color="#f7b267" />
+      <stop offset="0%" stop-color="#071426" />
+      <stop offset="28%" stop-color="#122d52" />
+      <stop offset="52%" stop-color="#3c3a6e" />
+      <stop offset="72%" stop-color="#a8555c" />
+      <stop offset="88%" stop-color="#e88a48" />
+      <stop offset="100%" stop-color="#ffd37a" />
     </linearGradient>
 
-    <!-- Ocean Gradient -->
-    <linearGradient id="sea" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#1d5b85" />
-      <stop offset="35%" stop-color="#0e3b63" />
-      <stop offset="75%" stop-color="#07223d" />
-      <stop offset="100%" stop-color="#041224" />
-    </linearGradient>
-
-    <!-- Sun Glow -->
-    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+    <!-- Sun Radial Glow -->
+    <radialGradient id="sunHalo" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#fffbe6" stop-opacity="1" />
-      <stop offset="35%" stop-color="#fde047" stop-opacity="0.85" />
-      <stop offset="70%" stop-color="#fb923c" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#fb923c" stop-opacity="0" />
+      <stop offset="22%" stop-color="#ffe07d" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#ff9e44" stop-opacity="0.42" />
+      <stop offset="80%" stop-color="#e85d4a" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#e85d4a" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Sun Water Reflection -->
-    <linearGradient id="sunReflect" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#fff3b0" stop-opacity="0.85" />
-      <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.45" />
+    <!-- Sun Beam Gradient -->
+    <linearGradient id="rayGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ffe89e" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#ffe89e" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Mountain Gradients (Atmospheric Depth) -->
+    <linearGradient id="mountFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a3966" />
+      <stop offset="65%" stop-color="#2c244a" />
+      <stop offset="100%" stop-color="#1b1c38" />
+    </linearGradient>
+    <linearGradient id="mountMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#272349" />
+      <stop offset="100%" stop-color="#12152c" />
+    </linearGradient>
+    <linearGradient id="mountNear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151830" />
+      <stop offset="100%" stop-color="#090c18" />
+    </linearGradient>
+
+    <!-- Soft Rim Light Gradient for Mountains -->
+    <linearGradient id="rimLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd98a" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#ff9d4d" stop-opacity="0.1" />
+    </linearGradient>
+
+    <!-- Ocean Depth Gradient -->
+    <linearGradient id="sea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2b5c84" />
+      <stop offset="28%" stop-color="#173d63" />
+      <stop offset="68%" stop-color="#0c2340" />
+      <stop offset="100%" stop-color="#061122" />
+    </linearGradient>
+
+    <!-- Golden Water Reflection -->
+    <linearGradient id="reflectGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff2b2" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#fbbf4e" stop-opacity="0.55" />
       <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Mountain Gradients -->
-    <linearGradient id="mountBack" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#21456b" />
-      <stop offset="100%" stop-color="#0f2742" />
-    </linearGradient>
-    <linearGradient id="mountFront" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#132d4a" />
-      <stop offset="100%" stop-color="#08182b" />
+    <!-- Cloud Gradient -->
+    <linearGradient id="cloudGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffb87a" stop-opacity="0" />
+      <stop offset="35%" stop-color="#ffd49e" stop-opacity="0.28" />
+      <stop offset="70%" stop-color="#f59e7a" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#c47bad" stop-opacity="0" />
     </linearGradient>
 
     <style>
-      /* Shining Sun Rays */
-      .sun-rays {
-        animation: spinRays 26s linear infinite;
+      /* Subtle Sun Halo Breathing */
+      .sun-halo-pulse {
+        animation: haloBreath 4.5s ease-in-out infinite alternate;
+        transform-origin: 880px 188px;
       }
-      .sun-rays-rev {
-        animation: spinRaysRev 38s linear infinite;
+      @keyframes haloBreath {
+        0% { opacity: 0.82; transform: scale(0.97); }
+        100% { opacity: 1; transform: scale(1.04); }
       }
-      @keyframes spinRays {
+
+      /* Slow Soft Rotating Beams */
+      .sun-beams {
+        animation: beamSpin 34s linear infinite;
+        transform-origin: 880px 188px;
+      }
+      @keyframes beamSpin {
         0% { transform: rotate(0deg); }
         100% { transform: rotate(360deg); }
       }
-      @keyframes spinRaysRev {
-        0% { transform: rotate(360deg); }
-        100% { transform: rotate(0deg); }
+
+      /* Twinkling Stars */
+      .star {
+        animation: twinkle 3s ease-in-out infinite alternate;
+      }
+      @keyframes twinkle {
+        0% { opacity: 0.2; }
+        100% { opacity: 0.9; }
       }
 
-      /* Sun Glow Pulse */
-      .sun-pulse {
-        animation: pulseGlow 4s ease-in-out infinite alternate;
-      }
-      @keyframes pulseGlow {
-        0% { opacity: 0.78; transform: scale(0.95); }
-        100% { opacity: 1; transform: scale(1.07); }
-      }
-
-      /* Water Shimmer */
-      .shimmer {
-        animation: shimmerFade 2.8s ease-in-out infinite alternate;
-      }
-      @keyframes shimmerFade {
-        0% { opacity: 0.35; transform: scaleX(0.92); }
-        100% { opacity: 0.9; transform: scaleX(1.06); }
-      }
-
-      /* Seamless Wave Motion */
-      .wave-back { animation: waveMove 14s linear infinite; }
-      .wave-mid  { animation: waveMove 18s linear infinite reverse; }
-      .wave-front{ animation: waveMove 24s linear infinite; }
-      @keyframes waveMove {
+      /* Seamless Waves */
+      .wave-1 { animation: waveShift 16s linear infinite; }
+      .wave-2 { animation: waveShift 22s linear infinite reverse; }
+      .wave-3 { animation: waveShift 28s linear infinite; }
+      @keyframes waveShift {
         0% { transform: translateX(0); }
         100% { transform: translateX(-600px); }
       }
 
-      /* Dolphin 1: Main Leaping Dolphin (Left-Center) */
-      .dolphin-1 {
-        animation: jump1 6s ease-in-out infinite;
+      /* Water Shimmer */
+      .shimmer {
+        animation: shimmerPulse 2.8s ease-in-out infinite alternate;
       }
-      @keyframes jump1 {
-        0%, 100% { transform: translate(210px, 235px) rotate(-48deg) scale(1); opacity: 0; }
-        8%  { transform: translate(240px, 190px) rotate(-38deg) scale(1); opacity: 1; }
-        24% { transform: translate(280px, 148px) rotate(-20deg) scale(1); opacity: 1; }
-        44% { transform: translate(335px, 118px) rotate(4deg) scale(1); opacity: 1; }
-        64% { transform: translate(395px, 142px) rotate(26deg) scale(1); opacity: 1; }
-        82% { transform: translate(450px, 185px) rotate(44deg) scale(1); opacity: 1; }
-        92% { transform: translate(485px, 230px) rotate(54deg) scale(1); opacity: 0; }
+      @keyframes shimmerPulse {
+        0% { opacity: 0.45; transform: scaleX(0.92); }
+        100% { opacity: 0.95; transform: scaleX(1.06); }
       }
 
-      /* Dolphin 2: Second Dolphin (Right-Center, Smaller/Further) */
-      .dolphin-2 {
-        animation: jump2 7s ease-in-out infinite;
-        animation-delay: 2.3s;
+      /* Dolphins: Smooth Parabolic Jumps */
+      .dolphin-a {
+        transform-origin: 0px 0px;
+        animation: jumpA 6.2s cubic-bezier(0.4, 0.0, 0.6, 1.0) infinite;
       }
-      @keyframes jump2 {
-        0%, 100% { transform: translate(590px, 210px) rotate(-46deg) scale(0.68); opacity: 0; }
-        10% { transform: translate(615px, 175px) rotate(-35deg) scale(0.68); opacity: 1; }
-        28% { transform: translate(650px, 142px) rotate(-18deg) scale(0.68); opacity: 1; }
-        48% { transform: translate(695px, 124px) rotate(5deg) scale(0.68); opacity: 1; }
-        68% { transform: translate(740px, 145px) rotate(28deg) scale(0.68); opacity: 1; }
-        86% { transform: translate(780px, 180px) rotate(44deg) scale(0.68); opacity: 1; }
-        95% { transform: translate(805px, 208px) rotate(52deg) scale(0.68); opacity: 0; }
-      }
-
-      /* Dolphin 3: Distant Small Pod Member */
-      .dolphin-3 {
-        animation: jump3 8s ease-in-out infinite;
-        animation-delay: 4.5s;
-      }
-      @keyframes jump3 {
-        0%, 100% { transform: translate(90px, 208px) rotate(-44deg) scale(0.45); opacity: 0; }
-        12% { transform: translate(110px, 182px) rotate(-32deg) scale(0.45); opacity: 1; }
-        50% { transform: translate(155px, 155px) rotate(4deg) scale(0.45); opacity: 1; }
-        88% { transform: translate(200px, 182px) rotate(40deg) scale(0.45); opacity: 1; }
-        96% { transform: translate(212px, 205px) rotate(48deg) scale(0.45); opacity: 0; }
+      @keyframes jumpA {
+        0%, 100% { transform: translate(215px, 240px) rotate(-52deg) scale(1.05); opacity: 0; }
+        8%  { transform: translate(238px, 200px) rotate(-40deg) scale(1.05); opacity: 1; }
+        25% { transform: translate(272px, 152px) rotate(-22deg) scale(1.05); opacity: 1; }
+        45% { transform: translate(318px, 122px) rotate(0deg) scale(1.05); opacity: 1; }
+        65% { transform: translate(365px, 148px) rotate(24deg) scale(1.05); opacity: 1; }
+        82% { transform: translate(408px, 194px) rotate(42deg) scale(1.05); opacity: 1; }
+        92% { transform: translate(436px, 236px) rotate(54deg) scale(1.05); opacity: 0; }
       }
 
-      /* Splash Pulse at Jump Points */
-      .splash-1 { animation: splash1 6s ease-in-out infinite; }
-      @keyframes splash1 {
-        0%, 100% { opacity: 0; transform: scale(0.5); }
+      .dolphin-b {
+        transform-origin: 0px 0px;
+        animation: jumpB 7.2s cubic-bezier(0.4, 0.0, 0.6, 1.0) infinite;
+        animation-delay: 2.2s;
+      }
+      @keyframes jumpB {
+        0%, 100% { transform: translate(605px, 214px) rotate(-50deg) scale(0.72); opacity: 0; }
+        10% { transform: translate(624px, 180px) rotate(-38deg) scale(0.72); opacity: 1; }
+        28% { transform: translate(652px, 146px) rotate(-20deg) scale(0.72); opacity: 1; }
+        48% { transform: translate(688px, 126px) rotate(2deg) scale(0.72); opacity: 1; }
+        68% { transform: translate(724px, 148px) rotate(24deg) scale(0.72); opacity: 1; }
+        84% { transform: translate(756px, 182px) rotate(40deg) scale(0.72); opacity: 1; }
+        94% { transform: translate(776px, 212px) rotate(50deg) scale(0.72); opacity: 0; }
+      }
+
+      .dolphin-c {
+        transform-origin: 0px 0px;
+        animation: jumpC 7.8s cubic-bezier(0.4, 0.0, 0.6, 1.0) infinite;
+        animation-delay: 4.4s;
+      }
+      @keyframes jumpC {
+        0%, 100% { transform: translate(495px, 212px) rotate(-48deg) scale(0.52); opacity: 0; }
+        12% { transform: translate(512px, 184px) rotate(-36deg) scale(0.52); opacity: 1; }
+        50% { transform: translate(555px, 158px) rotate(2deg) scale(0.52); opacity: 1; }
+        88% { transform: translate(598px, 184px) rotate(38deg) scale(0.52); opacity: 1; }
+        96% { transform: translate(612px, 210px) rotate(46deg) scale(0.52); opacity: 0; }
+      }
+
+      /* Splash Ripples */
+      .splash-a { animation: splashA 6.2s ease-out infinite; }
+      @keyframes splashA {
+        0%, 6%, 94%, 100% { opacity: 0; transform: scale(0.6); }
         12%, 22% { opacity: 0.85; transform: scale(1); }
-        88%, 96% { opacity: 0.75; transform: scale(0.95); }
+        86%, 92% { opacity: 0.75; transform: scale(0.95); }
+      }
+      .splash-b { animation: splashB 7.2s ease-out infinite; animation-delay: 2.2s; }
+      @keyframes splashB {
+        0%, 8%, 94%, 100% { opacity: 0; transform: scale(0.6); }
+        14%, 24% { opacity: 0.8; transform: scale(1); }
+        86%, 92% { opacity: 0.7; transform: scale(0.95); }
       }
 
-      /* Seagulls */
+      /* Gliding Birds */
       .bird {
-        animation: glide 16s linear infinite;
+        animation: fly 15s linear infinite;
       }
-      @keyframes glide {
+      @keyframes fly {
         0% { transform: translate(0px, 0px); opacity: 0; }
         15% { opacity: 0.75; }
         85% { opacity: 0.75; }
-        100% { transform: translate(240px, -35px); opacity: 0; }
+        100% { transform: translate(210px, -28px); opacity: 0; }
       }
     </style>
   </defs>
 
-  <!-- Sky Background -->
-  <rect width="1200" height="200" fill="url(#sky)" />
+  <!-- Sky -->
+  <rect width="1200" height="210" fill="url(#sky)" />
 
-  <!-- Subtle High Clouds -->
-  <g fill="#ffffff" opacity="0.12">
-    <ellipse cx="280" cy="65" rx="110" ry="14" />
-    <ellipse cx="520" cy="90" rx="90" ry="11" />
-    <ellipse cx="820" cy="55" rx="130" ry="15" />
+  <!-- Subtle Stars in Upper Sky -->
+  <g fill="#ffffff">
+    <circle class="star" cx="95" cy="34" r="1.3" />
+    <circle class="star" style="animation-delay:1s" cx="210" cy="52" r="1.1" />
+    <circle class="star" style="animation-delay:2s" cx="340" cy="28" r="1.5" />
+    <circle class="star" style="animation-delay:0.6s" cx="520" cy="44" r="1.1" />
+    <circle class="star" style="animation-delay:1.5s" cx="690" cy="30" r="1.3" />
+    <circle class="star" style="animation-delay:2.4s" cx="1040" cy="36" r="1.4" />
+    <circle class="star" style="animation-delay:0.9s" cx="1140" cy="62" r="1.1" />
+  </g>
+
+  <!-- Soft Wispy Sunset Clouds -->
+  <g fill="url(#cloudGrad)">
+    <path d="M 160 72 Q 230 60 310 68 Q 380 64 440 74 Q 350 80 260 78 Q 200 80 160 72 Z" />
+    <path d="M 560 54 Q 640 42 730 50 Q 810 46 880 58 Q 790 64 690 60 Q 620 64 560 54 Z" />
+    <path d="M 940 88 Q 1020 78 1100 84 Q 1150 86 1190 94 Q 1100 98 1020 94 Z" />
+    <path d="M 40 104 Q 110 94 190 100 Q 240 102 270 108 Q 180 112 100 108 Z" opacity="0.7" />
   </g>
 
   <!-- Gliding Seagulls -->
-  <g stroke="#0a1f33" stroke-width="2" fill="none" stroke-linecap="round">
-    <path class="bird" style="animation-delay: 0s;" d="M 430 105 Q 438 98 446 105 Q 454 98 462 105" />
-    <path class="bird" style="animation-delay: 6s;" d="M 380 125 Q 386 120 392 125 Q 398 120 404 125" />
+  <g stroke="#1b1f3a" stroke-width="1.8" fill="none" stroke-linecap="round">
+    <path class="bird" style="animation-delay:0s;" d="M 450 108 Q 458 101 466 108 Q 474 101 482 108" />
+    <path class="bird" style="animation-delay:6s;" d="M 390 126 Q 396 121 402 126 Q 408 121 414 126" />
   </g>
 
-  <!-- SHINING SUN (Centered at 890, 182) -->
-  <g transform="translate(890, 182)">
-    <!-- Outer Glow Pulse -->
-    <circle class="sun-pulse" cx="0" cy="0" r="135" fill="url(#sunGlow)" />
+  <!-- GLOWING SUN (Center 880, 188) -->
+  <g>
+    <!-- Wide Soft Halo -->
+    <circle class="sun-halo-pulse" cx="880" cy="188" r="185" fill="url(#sunHalo)" />
 
-    <!-- Rotating Sun Rays (Primary) -->
-    <g class="sun-rays" fill="#fef08a" opacity="0.55">
-      <polygon points="0,-115 7,-55 -7,-55" />
-      <polygon points="0,115 7,55 -7,55" />
-      <polygon points="-115,0 -55,7 -55,-7" />
-      <polygon points="115,0 55,7 55,-7" />
-      <polygon points="-81,-81 -35,-48 -48,-35" />
-      <polygon points="81,81 35,48 48,35" />
-      <polygon points="81,-81 48,-35 35,-48" />
-      <polygon points="-81,81 -48,35 -35,48" />
+    <!-- Subtle Rotating Light Beams -->
+    <g class="sun-beams" opacity="0.38">
+      <polygon points="880,188 820,0 860,0" fill="url(#rayGrad)" />
+      <polygon points="880,188 900,0 940,0" fill="url(#rayGrad)" />
+      <polygon points="880,188 1010,20 1045,45" fill="url(#rayGrad)" />
+      <polygon points="880,188 745,35 775,5" fill="url(#rayGrad)" />
+      <polygon points="880,188 1110,110 1125,145" fill="url(#rayGrad)" />
+      <polygon points="880,188 650,125 660,160" fill="url(#rayGrad)" />
     </g>
 
-    <!-- Rotating Sun Rays (Counter Layer) -->
-    <g class="sun-rays-rev" fill="#fdba74" opacity="0.45">
-      <polygon points="42,-106 24,-50 10,-52" />
-      <polygon points="-42,106 -24,50 -10,52" />
-      <polygon points="-106,-42 -50,-24 -52,-10" />
-      <polygon points="106,42 50,24 52,10" />
-      <polygon points="-106,42 -52,10 -50,24" />
-      <polygon points="106,-42 52,-10 50,-24" />
-    </g>
-
-    <!-- Sun Core -->
-    <circle cx="0" cy="0" r="46" fill="#fffbe6" />
-    <circle cx="0" cy="0" r="38" fill="#fde047" opacity="0.75" />
+    <!-- Sun Disc (partially masked by ocean) -->
+    <circle cx="880" cy="188" r="52" fill="#ffdf80" opacity="0.65" />
+    <circle cx="880" cy="188" r="42" fill="#fff7cc" />
+    <circle cx="880" cy="188" r="34" fill="#ffffff" opacity="0.75" />
   </g>
 
-  <!-- MOUNTAINS ON LEFT SIDE -->
-  <!-- Back Mountain Range -->
-  <path d="M 0 200 L 0 98 L 95 132 L 185 70 L 285 148 L 378 92 L 475 165 L 545 200 Z" fill="url(#mountBack)" />
-  <!-- Golden Sunlight Rim on Back Peaks -->
-  <path d="M 185 70 L 285 148 L 270 152 L 185 86 Z" fill="#fbbf24" opacity="0.4" />
-  <path d="M 378 92 L 475 165 L 462 168 L 378 106 Z" fill="#f59e0b" opacity="0.3" />
+  <!-- MOUNTAINS ON LEFT SIDE (3 Atmospheric Layers) -->
+  <!-- Far Ridge -->
+  <path d="M 0 210 L 0 112 L 92 144 L 178 72 L 274 148 L 368 98 L 462 164 L 532 210 Z" fill="url(#mountFar)" />
+  <!-- Subtle Rim Light on Far Ridge -->
+  <path d="M 178 72 L 274 148 L 368 98" fill="none" stroke="url(#rimLight)" stroke-width="1.8" opacity="0.7" />
 
-  <!-- Front Mountain Range -->
-  <path d="M 0 200 L 0 138 L 78 156 L 165 104 L 262 172 L 342 132 L 435 200 Z" fill="url(#mountFront)" />
-  <!-- Front Peak Rim Highlight -->
-  <path d="M 165 104 L 262 172 L 248 176 L 165 118 Z" fill="#fcd34d" opacity="0.35" />
+  <!-- Mid Ridge -->
+  <path d="M 0 210 L 0 140 L 84 160 L 168 106 L 262 172 L 344 134 L 432 210 Z" fill="url(#mountMid)" />
+  <!-- Soft Rim Light on Mid Ridge -->
+  <path d="M 168 106 L 262 172 L 344 134" fill="none" stroke="url(#rimLight)" stroke-width="2" opacity="0.65" />
 
-  <!-- SEA / OCEAN BASE -->
-  <rect x="0" y="198" width="1200" height="122" fill="url(#sea)" />
+  <!-- Near Dark Ridge -->
+  <path d="M 0 210 L 0 166 L 78 182 L 158 142 L 248 190 L 325 210 Z" fill="url(#mountNear)" />
+  <path d="M 158 142 L 248 190" fill="none" stroke="url(#rimLight)" stroke-width="1.6" opacity="0.5" />
 
-  <!-- Horizon Light Line -->
-  <line x1="0" y1="198" x2="1200" y2="198" stroke="#fde68a" stroke-width="1.5" opacity="0.55" />
+  <!-- Sea Base -->
+  <rect x="0" y="205" width="1200" height="115" fill="url(#sea)" />
 
-  <!-- Sun Reflection Pillar on Water -->
-  <g transform="translate(890, 198)">
-    <ellipse class="shimmer" cx="0" cy="52" rx="58" ry="48" fill="url(#sunReflect)" />
-    <g class="shimmer" fill="#fff7cc">
-      <ellipse cx="0" cy="8" rx="42" ry="2.8" opacity="0.9" />
-      <ellipse cx="0" cy="20" rx="34" ry="2.5" opacity="0.8" />
-      <ellipse cx="0" cy="34" rx="26" ry="2.2" opacity="0.7" />
-      <ellipse cx="0" cy="50" rx="19" ry="2" opacity="0.6" />
-      <ellipse cx="0" cy="68" rx="12" ry="1.8" opacity="0.45" />
+  <!-- Horizon Glow Line -->
+  <line x1="0" y1="205" x2="1200" y2="205" stroke="#ffe7a3" stroke-width="1.4" opacity="0.65" />
+
+  <!-- Sun Reflection on Water -->
+  <g transform="translate(880, 205)">
+    <ellipse class="shimmer" cx="0" cy="46" rx="72" ry="44" fill="url(#reflectGrad)" />
+    <g class="shimmer" fill="#fff8d6">
+      <ellipse cx="0" cy="6" rx="52" ry="2.6" opacity="0.95" />
+      <ellipse cx="0" cy="16" rx="42" ry="2.3" opacity="0.85" />
+      <ellipse cx="0" cy="28" rx="32" ry="2.0" opacity="0.75" />
+      <ellipse cx="0" cy="42" rx="22" ry="1.8" opacity="0.6" />
+      <ellipse cx="0" cy="58" rx="14" ry="1.5" opacity="0.45" />
     </g>
   </g>
 
-  <!-- Back Wave Layer -->
-  <g class="wave-back">
-    <path d="M 0 214 Q 75 204 150 214 T 300 214 T 450 214 T 600 214 T 750 214 T 900 214 T 1050 214 T 1200 214 T 1350 214 T 1500 214 T 1650 214 T 1800 214 L 1800 320 L 0 320 Z" fill="#16446e" opacity="0.8" />
+  <!-- Wave Layer 1 (Back) -->
+  <g class="wave-1">
+    <path d="M 0 220 Q 75 210 150 220 T 300 220 T 450 220 T 600 220 T 750 220 T 900 220 T 1050 220 T 1200 220 T 1350 220 T 1500 220 T 1650 220 T 1800 220 L 1800 320 L 0 320 Z" fill="#1c4b73" opacity="0.72" />
   </g>
 
-  <!-- JUMPING DOLPHINS (Placed above back wave, behind front waves) -->
-  <!-- Dolphin 1: Main Jumper -->
-  <g class="dolphin-1">
-    <g transform="translate(0,0)">
-      <!-- Dolphin Body Silhouette -->
-      <path d="M 38 2
-               C 30 -2, 24 -6, 17 -6
-               C 12 -12, 4 -18, -4 -19
-               C -1 -13, 0 -9, -3 -6
-               C -13 -4, -23 0, -33 4
-               C -39 -2, -44 -4, -47 -2
-               C -43 3, -40 6, -37 8
-               C -41 10, -46 14, -45 16
-               C -40 13, -35 10, -30 9
-               C -18 11, -4 11, 10 8
-               C 8 13, 4 17, 1 19
-               C 8 15, 13 11, 17 8
-               C 24 6, 31 4, 39 3 Z" fill="#0b223d" />
-      <!-- Belly / Sunlit Highlight -->
-      <path d="M 10 8 C -4 11, -18 11, -30 9 C -25 6, -12 5, 2 5 C 8 5, 12 6, 10 8 Z" fill="#7dd3fc" opacity="0.72" />
-      <!-- Eye -->
-      <circle cx="24" cy="-1.5" r="1.2" fill="#ffffff" />
-    </g>
+  <!-- JUMPING DOLPHINS -->
+  <!-- Dolphin A (Main Center-Left Jumper) -->
+  <g class="dolphin-a">
+    <!-- Body -->
+    <path d="M 44 2
+             C 38 -3, 31 -8, 22 -10
+             C 16 -19, 6 -26, -6 -28
+             C -1 -20, 1 -14, -3 -9
+             C -16 -8, -29 -3, -40 2
+             C -46 -5, -52 -9, -57 -7
+             C -52 -1, -49 2, -47 4
+             C -52 7, -57 12, -55 15
+             C -49 11, -43 8, -36 7
+             C -22 11, -5 10, 10 7
+             C 6 14, 1 19, -3 22
+             C 6 18, 13 12, 19 8
+             C 27 6, 36 4, 44 2 Z"
+          fill="#173c61" />
+    <!-- Warm Rim Highlight along back -->
+    <path d="M 42 -1 C 35 -6, 28 -10, 21 -12 C 15 -20, 6 -26, -4 -27 C 0 -20, 1 -15, -2 -10 C -10 -9, -20 -6, -30 -1"
+          fill="none" stroke="#ffd98a" stroke-width="2.2" stroke-linecap="round" opacity="0.85" />
+    <!-- Sky-blue Belly Sheen -->
+    <path d="M 10 7 C -5 10, -22 11, -36 7 C -28 4, -12 4, 4 4 C 9 4, 12 5, 10 7 Z"
+          fill="#93dcff" opacity="0.72" />
+    <!-- Eye -->
+    <circle cx="29" cy="-3" r="1.5" fill="#ffffff" />
   </g>
 
-  <!-- Dolphin 2: Mid-Distance Jumper -->
-  <g class="dolphin-2">
-    <g>
-      <path d="M 38 2
-               C 30 -2, 24 -6, 17 -6
-               C 12 -12, 4 -18, -4 -19
-               C -1 -13, 0 -9, -3 -6
-               C -13 -4, -23 0, -33 4
-               C -39 -2, -44 -4, -47 -2
-               C -43 3, -40 6, -37 8
-               C -41 10, -46 14, -45 16
-               C -40 13, -35 10, -30 9
-               C -18 11, -4 11, 10 8
-               C 8 13, 4 17, 1 19
-               C 8 15, 13 11, 17 8
-               C 24 6, 31 4, 39 3 Z" fill="#103257" />
-      <path d="M 10 8 C -4 11, -18 11, -30 9 C -25 6, -12 5, 2 5 C 8 5, 12 6, 10 8 Z" fill="#bae6fd" opacity="0.65" />
-      <circle cx="24" cy="-1.5" r="1.2" fill="#ffffff" />
-    </g>
+  <!-- Dolphin B (Mid-Distance Right Jumper) -->
+  <g class="dolphin-b">
+    <path d="M 44 2
+             C 38 -3, 31 -8, 22 -10
+             C 16 -19, 6 -26, -6 -28
+             C -1 -20, 1 -14, -3 -9
+             C -16 -8, -29 -3, -40 2
+             C -46 -5, -52 -9, -57 -7
+             C -52 -1, -49 2, -47 4
+             C -52 7, -57 12, -55 15
+             C -49 11, -43 8, -36 7
+             C -22 11, -5 10, 10 7
+             C 6 14, 1 19, -3 22
+             C 6 18, 13 12, 19 8
+             C 27 6, 36 4, 44 2 Z"
+          fill="#1d4c78" />
+    <path d="M 42 -1 C 35 -6, 28 -10, 21 -12 C 15 -20, 6 -26, -4 -27 C 0 -20, 1 -15, -2 -10"
+          fill="none" stroke="#ffe4a3" stroke-width="2.4" stroke-linecap="round" opacity="0.9" />
+    <path d="M 10 7 C -5 10, -22 11, -36 7 C -28 4, -12 4, 4 4 C 9 4, 12 5, 10 7 Z"
+          fill="#bae6fd" opacity="0.78" />
+    <circle cx="29" cy="-3" r="1.5" fill="#ffffff" />
   </g>
 
-  <!-- Dolphin 3: Small Distant Jumper -->
-  <g class="dolphin-3">
-    <g>
-      <path d="M 38 2
-               C 30 -2, 24 -6, 17 -6
-               C 12 -12, 4 -18, -4 -19
-               C -1 -13, 0 -9, -3 -6
-               C -13 -4, -23 0, -33 4
-               C -39 -2, -44 -4, -47 -2
-               C -43 3, -40 6, -37 8
-               C -41 10, -46 14, -45 16
-               C -40 13, -35 10, -30 9
-               C -18 11, -4 11, 10 8
-               C 8 13, 4 17, 1 19
-               C 8 15, 13 11, 17 8
-               C 24 6, 31 4, 39 3 Z" fill="#153f6b" />
-      <circle cx="24" cy="-1.5" r="1.2" fill="#ffffff" />
-    </g>
+  <!-- Dolphin C (Distant Small Pod Member) -->
+  <g class="dolphin-c">
+    <path d="M 44 2
+             C 38 -3, 31 -8, 22 -10
+             C 16 -19, 6 -26, -6 -28
+             C -1 -20, 1 -14, -3 -9
+             C -16 -8, -29 -3, -40 2
+             C -46 -5, -52 -9, -57 -7
+             C -52 -1, -49 2, -47 4
+             C -52 7, -57 12, -55 15
+             C -49 11, -43 8, -36 7
+             C -22 11, -5 10, 10 7
+             C 6 14, 1 19, -3 22
+             C 6 18, 13 12, 19 8
+             C 27 6, 36 4, 44 2 Z"
+          fill="#173c61" />
+    <circle cx="29" cy="-3" r="1.4" fill="#ffffff" />
   </g>
 
-  <!-- Mid Wave Layer (Hides Dolphin Entry/Exit Base Smoothly) -->
-  <g class="wave-mid">
-    <path d="M 0 240 Q 100 228 200 240 T 400 240 T 600 240 T 800 240 T 1000 240 T 1200 240 T 1400 240 T 1600 240 T 1800 240 L 1800 320 L 0 320 Z" fill="#0d314f" opacity="0.88" />
+  <!-- Wave Layer 2 (Mid - masks lower jump entry) -->
+  <g class="wave-2">
+    <path d="M 0 244 Q 100 232 200 244 T 400 244 T 600 244 T 800 244 T 1000 244 T 1200 244 T 1400 244 T 1600 244 T 1800 244 L 1800 320 L 0 320 Z" fill="#123456" opacity="0.88" />
   </g>
 
-  <!-- Splash Ripples at Jump Points -->
-  <g class="splash-1" fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round">
-    <path d="M 225 242 Q 240 232 255 242" />
-    <path d="M 470 240 Q 485 231 500 240" />
+  <!-- Splash Ripples & Droplets -->
+  <g class="splash-a" fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round">
+    <path d="M 222 244 Q 238 234 254 244" />
+    <path d="M 428 242 Q 442 234 456 242" />
+    <circle cx="232" cy="232" r="1.8" fill="#e0f2fe" stroke="none" />
+    <circle cx="244" cy="228" r="1.3" fill="#e0f2fe" stroke="none" />
+  </g>
+  <g class="splash-b" fill="none" stroke="#e0f2fe" stroke-width="1.6" stroke-linecap="round">
+    <path d="M 612 218 Q 624 211 636 218" />
+    <path d="M 766 216 Q 778 209 790 216" />
+    <circle cx="624" cy="208" r="1.4" fill="#e0f2fe" stroke="none" />
   </g>
 
-  <!-- Front Wave Layer -->
-  <g class="wave-front">
-    <path d="M 0 268 Q 150 254 300 268 T 600 268 T 900 268 T 1200 268 T 1500 268 T 1800 268 L 1800 320 L 0 320 Z" fill="#071f38" opacity="0.96" />
+  <!-- Wave Layer 3 (Front Dark Wave) -->
+  <g class="wave-3">
+    <path d="M 0 274 Q 150 260 300 274 T 600 274 T 900 274 T 1200 274 T 1500 274 T 1800 274 L 1800 320 L 0 320 Z" fill="#081c34" opacity="0.96" />
   </g>
 
   <!-- Subtle Wave Foam Highlights -->
-  <g stroke="#93c5fd" stroke-width="1.2" fill="none" opacity="0.4">
-    <path d="M 830 222 Q 890 216 950 222" />
-    <path d="M 850 256 Q 890 251 930 256" />
-    <path d="M 310 222 Q 360 216 410 222" />
+  <g stroke="#93c5fd" stroke-width="1.2" fill="none" opacity="0.38">
+    <path d="M 810 228 Q 880 222 950 228" />
+    <path d="M 835 260 Q 880 255 925 260" />
+    <path d="M 290 228 Q 340 222 390 228" />
+    <path d="M 620 232 Q 665 227 710 232" />
   </g>
 </svg>
