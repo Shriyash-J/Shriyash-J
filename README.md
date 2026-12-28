@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Shriyash Joshi 👋
 
-<!--
-**Shriyash-J/Shriyash-J** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring AI/ML Engineer · Data Science & Data Engineering**
 
-Here are some ideas to get you started:
+I build end-to-end projects that go from raw data to working systems. Currently focused on [your current focus, e.g., "RAG pipelines and model evaluation"].
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔭 What I'm Working On
+
+- **Towards v2.0** — Our project help user to manage their tasks , analyze their consistency and track their habit streaks. 
+
+### 🛠️ Tech Stack
+
+`Python` `PyTorch` `SQL` `Docker` `Pandas` `Scikit-learn`
+
+### 📫 How to Reach Me
+
+[LinkedIn](https://www.linkedin.com/in/shriyash-joshi/) · [Email](srjoshi2005@gmail.com) · [Portfolio](your-link)
