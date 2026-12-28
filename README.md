@@ -10,6 +10,13 @@
   <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sunset-header.svg" width="100%" style="border-radius: 12px;" alt="Live Sunset, Mountains, Sea and Jumping Dolphins" />
 </div>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/aurora-header.svg" width="100%" style="border-radius: 12px;" alt="Live Sunset, Mountains, Sea and Jumping Dolphins" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sky.svg" width="100%" style="border-radius: 12px;" alt="Live Sunset, Mountains, Sea and Jumping Dolphins" />
+</div>
 
 # Hi, I'm Shriyash Joshi 👋
 
