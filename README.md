@@ -1,8 +1,6 @@
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sunset-header.svg" width="100%" style="border-radius: 12px;" alt="Live Sunset, Mountains, Sea and Jumping Dolphins" />
+  <img src="[https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sunset-header.svg](https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sunset-header.svg)" width="100%" style="border-radius: 12px;" alt="Live Sunset, Mountains, Sea and Jumping Dolphins" />
 </div>
-
 
 <h1 align="center">Hi, I'm Shriyash Joshi 👋</h1>
 
@@ -12,14 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
-    <img src="https://img.shields.io/badge/LinkedIn-2D1B4E?style=for-the-badge&logo=linkedin&logoColor=FF8C42" alt="LinkedIn" />
+  <a href="[https://linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)">
+    <img src="[https://img.shields.io/badge/LinkedIn-2D1B4E?style=for-the-badge&logo=linkedin&logoColor=FF8C42](https://img.shields.io/badge/LinkedIn-2D1B4E?style=for-the-badge&logo=linkedin&logoColor=FF8C42)" alt="LinkedIn" />
   </a>
   <a href="mailto:YOUR-EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-2D1B4E?style=for-the-badge&logo=gmail&logoColor=FF8C42" alt="Email" />
+    <img src="[https://img.shields.io/badge/Email-2D1B4E?style=for-the-badge&logo=gmail&logoColor=FF8C42](https://img.shields.io/badge/Email-2D1B4E?style=for-the-badge&logo=gmail&logoColor=FF8C42)" alt="Email" />
   </a>
-  <a href="https://github.com/Shriyash-J">
-    <img src="https://img.shields.io/badge/GitHub-2D1B4E?style=for-the-badge&logo=github&logoColor=FF8C42" alt="GitHub" />
+  <a href="[https://github.com/Shriyash-J](https://github.com/Shriyash-J)">
+    <img src="[https://img.shields.io/badge/GitHub-2D1B4E?style=for-the-badge&logo=github&logoColor=FF8C42](https://img.shields.io/badge/GitHub-2D1B4E?style=for-the-badge&logo=github&logoColor=FF8C42)" alt="GitHub" />
   </a>
 </p>
 
@@ -31,9 +29,9 @@
 name: Shriyash Joshi
 education: PGCP-BDA @ C-DAC Kharghar | B.Tech AI & DS
 location: Pune, India
-focus: [AI/ML, Big Data Analytics, Cloud computing (AWS),  Data Engineering , Data Scientist]
+focus: [AI/ML, Big Data Analytics, Cloud Computing (AWS), Data Engineering, Data Science]
 philosophy: "Always have a hunger to learn new things and love the machines"
-open_to: Fresher roles in Data Science, AI/ML Engineering , Big Data analytics and Engineering
+open_to: Fresher roles in Data Science, AI/ML Engineering, Big Data Analytics & Engineering
 ```
 
 ### `> 02_skills.yml`
@@ -170,8 +168,8 @@ extra_curricular:
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shriyash-J&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF8C42&icon_color=FF8C42&text_color=c9d1d9" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shriyash-J&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF8C42&text_color=c9d1d9" height="150" />
+  <img src="[https://github-readme-stats.vercel.app/api?username=Shriyash-J&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF8C42&icon_color=FF8C42&text_color=c9d1d9](https://github-readme-stats.vercel.app/api?username=Shriyash-J&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF8C42&icon_color=FF8C42&text_color=c9d1d9)" height="150" />
+  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shriyash-J&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF8C42&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/top-langs/?username=Shriyash-J&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF8C42&text_color=c9d1d9)" height="150" />
 </p>
 
 <!-- NIGHT FOOTER -->
