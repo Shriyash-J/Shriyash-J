@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sky-night.svg" />
-    <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sky.svg" width="900" alt="Weather Sky Strip — Pune" />
+    <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sky.svg" width="100%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Weather Sky Strip — Pune" />
   </picture>
 </div>
 
