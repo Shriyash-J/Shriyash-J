@@ -1,0 +1,428 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="auto">
+  <defs>
+    <!-- Deep Tech Background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070f" />
+      <stop offset="50%" stop-color="#091121" />
+      <stop offset="100%" stop-color="#060b17" />
+    </linearGradient>
+
+    <!-- Blueprint Grid Pattern -->
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1b2d4d" stroke-width="0.7" opacity="0.45" />
+      <circle cx="0" cy="0" r="1.2" fill="#38bdf8" opacity="0.35" />
+    </pattern>
+
+    <!-- Ambient Glows -->
+    <radialGradient id="glowCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.85" />
+      <stop offset="35%" stop-color="#7c3aed" stop-opacity="0.38" />
+      <stop offset="70%" stop-color="#2563eb" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowLeft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.38" />
+      <stop offset="55%" stop-color="#06b6d4" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.32" />
+      <stop offset="60%" stop-color="#8b5cf6" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Core Disc Gradient -->
+    <linearGradient id="coreFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="50%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+
+    <!-- Pipeline Gradients -->
+    <linearGradient id="pipeCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <linearGradient id="pipeViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+
+    <linearGradient id="pipePink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+
+    <!-- Radar Sweep -->
+    <linearGradient id="radarSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0" />
+      <stop offset="100%" stop-color="#00f2fe" stop-opacity="0.42" />
+    </linearGradient>
+
+    <!-- Layer Gradients -->
+    <linearGradient id="layerTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.12" />
+    </linearGradient>
+    <linearGradient id="layerMid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="layerBot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.1" />
+    </linearGradient>
+
+    <style>
+      /* Rotating HUD Rings (centered locally) */
+      .spin-cw-slow { animation: spinCW 28s linear infinite; }
+      .spin-cw-fast { animation: spinCW 14s linear infinite; }
+      .spin-ccw { animation: spinCCW 20s linear infinite; }
+      @keyframes spinCW {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes spinCCW {
+        0% { transform: rotate(360deg); }
+        100% { transform: rotate(0deg); }
+      }
+
+      /* Core Pulse */
+      .core-pulse {
+        animation: coreBreath 3.2s ease-in-out infinite alternate;
+      }
+      @keyframes coreBreath {
+        0% { opacity: 0.78; transform: scale(0.95); }
+        100% { opacity: 1; transform: scale(1.06); }
+      }
+
+      /* Flowing Packets Along Pipeline */
+      .flow-fast {
+        stroke-dasharray: 16 28;
+        animation: dashFlow 2.4s linear infinite;
+      }
+      .flow-mid {
+        stroke-dasharray: 12 32;
+        animation: dashFlow 3.8s linear infinite;
+      }
+      .flow-slow {
+        stroke-dasharray: 10 36;
+        animation: dashFlow 5.2s linear infinite;
+      }
+      @keyframes dashFlow {
+        0% { stroke-dashoffset: 220; }
+        100% { stroke-dashoffset: 0; }
+      }
+
+      /* Rising Data Beams in Isometric Stack */
+      .rise-packet {
+        animation: riseUp 3s ease-in-out infinite;
+      }
+      .rise-packet-2 {
+        animation: riseUp 3.6s ease-in-out infinite;
+        animation-delay: 1.2s;
+      }
+      .rise-packet-3 {
+        animation: riseUp 4.2s ease-in-out infinite;
+        animation-delay: 2.1s;
+      }
+      @keyframes riseUp {
+        0% { transform: translateY(28px); opacity: 0; }
+        25% { opacity: 1; }
+        75% { opacity: 1; }
+        100% { transform: translateY(-42px); opacity: 0; }
+      }
+
+      /* Node Glow Pulse */
+      .node-pulse {
+        animation: pulseNode 2.2s ease-in-out infinite alternate;
+      }
+      @keyframes pulseNode {
+        0% { opacity: 0.4; }
+        100% { opacity: 1; }
+      }
+
+      /* Telemetry Bars (Bottom) */
+      .bar-anim {
+        transform-box: fill-box;
+        transform-origin: center bottom;
+        animation: barWave 2.2s ease-in-out infinite alternate;
+      }
+      @keyframes barWave {
+        0% { transform: scaleY(0.28); opacity: 0.45; }
+        100% { transform: scaleY(1); opacity: 0.95; }
+      }
+
+      /* Smooth Waveform Dash */
+      .wave-dash {
+        stroke-dasharray: 30 18;
+        animation: waveShift 8s linear infinite;
+      }
+      @keyframes waveShift {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -240; }
+      }
+
+      /* Floating Hologram Cards (Right Output) */
+      .float-card-1 {
+        animation: floatY 4.5s ease-in-out infinite alternate;
+      }
+      .float-card-2 {
+        animation: floatY 5.5s ease-in-out infinite alternate;
+        animation-delay: 1.5s;
+      }
+      .float-card-3 {
+        animation: floatY 6s ease-in-out infinite alternate;
+        animation-delay: 2.7s;
+      }
+      @keyframes floatY {
+        0% { transform: translateY(0px); }
+        100% { transform: translateY(-8px); }
+      }
+
+      /* Ambient Particles */
+      .spark {
+        animation: twinkle 2.5s ease-in-out infinite alternate;
+      }
+      @keyframes twinkle {
+        0% { opacity: 0.15; }
+        100% { opacity: 0.9; }
+      }
+    </style>
+  </defs>
+
+  <!-- 1. Dark Blueprint Background -->
+  <rect width="1200" height="340" fill="url(#bgGrad)" />
+  <rect width="1200" height="340" fill="url(#techGrid)" />
+
+  <!-- Ambient Radial Glows -->
+  <circle cx="860" cy="165" r="240" fill="url(#glowCore)" />
+  <circle cx="240" cy="175" r="210" fill="url(#glowLeft)" />
+  <circle cx="1080" cy="170" r="150" fill="url(#glowRight)" />
+
+  <!-- Subtle Decorative Corner Brackets -->
+  <g stroke="#1e3a5f" stroke-width="1.2" fill="none" opacity="0.7">
+    <path d="M 16 36 L 16 16 L 36 16" />
+    <path d="M 1164 16 L 1184 16 L 1184 36" />
+    <path d="M 16 304 L 16 324 L 36 324" />
+    <path d="M 1164 324 L 1184 324 L 1184 304" />
+  </g>
+
+  <!-- Twinkling Ambient Tech Sparks -->
+  <g fill="#38bdf8">
+    <circle class="spark" cx="80" cy="55" r="1.5" />
+    <circle class="spark" style="animation-delay:1s" cx="440" cy="42" r="1.2" fill="#c084fc" />
+    <circle class="spark" style="animation-delay:0.5s" cx="590" cy="68" r="1.4" />
+    <circle class="spark" style="animation-delay:1.7s" cx="720" cy="40" r="1.2" fill="#f472b6" />
+    <circle class="spark" style="animation-delay:0.8s" cx="990" cy="52" r="1.5" />
+    <circle class="spark" style="animation-delay:2.1s" cx="1120" cy="78" r="1.3" fill="#10b981" />
+    <circle class="spark" style="animation-delay:1.3s" cx="390" cy="95" r="1.1" />
+  </g>
+
+  <!-- 2. LEFT: ISOMETRIC DATA LAKEHOUSE STACK -->
+  <!-- Vertical Data Spine -->
+  <g stroke="#38bdf8" stroke-width="1.2" opacity="0.4">
+    <line x1="215" y1="105" x2="215" y2="245" stroke-dasharray="4 4" />
+    <line x1="265" y1="105" x2="265" y2="245" stroke-dasharray="4 4" />
+  </g>
+
+  <!-- Top Isometric Layer (AI / Model Layer) -->
+  <g>
+    <polygon points="240,75 325,118 240,161 155,118" fill="url(#layerTop)" stroke="#38bdf8" stroke-width="1.6" />
+    <polygon points="240,86 306,118 240,150 174,118" fill="none" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="6 4" opacity="0.7" />
+    <circle cx="240" cy="118" r="5" fill="#00f2fe" />
+    <circle cx="215" cy="128" r="3" fill="#38bdf8" class="node-pulse" />
+    <circle cx="265" cy="128" r="3" fill="#38bdf8" class="node-pulse" />
+    <circle cx="195" cy="118" r="2.5" fill="#c084fc" class="node-pulse" />
+    <circle cx="285" cy="118" r="2.5" fill="#c084fc" class="node-pulse" />
+    <!-- Connector lines inside top layer -->
+    <path d="M 195 118 L 215 128 L 240 118 L 265 128 L 285 118 M 215 128 L 240 118 L 265 128" fill="none" stroke="#7dd3fc" stroke-width="1.2" opacity="0.85" />
+  </g>
+
+  <!-- Mid Isometric Layer (Transformation / Feature Store) -->
+  <g>
+    <polygon points="240,130 325,173 240,216 155,173" fill="url(#layerMid)" stroke="#10b981" stroke-width="1.6" />
+    <polygon points="240,141 306,173 240,205 174,173" fill="none" stroke="#6ee7b7" stroke-width="1" stroke-dasharray="8 4" opacity="0.65" />
+    <rect x="210" y="168" width="12" height="10" rx="2" fill="#10b981" class="node-pulse" />
+    <rect x="234" y="164" width="12" height="10" rx="2" fill="#38bdf8" class="node-pulse" />
+    <rect x="258" y="168" width="12" height="10" rx="2" fill="#10b981" class="node-pulse" />
+  </g>
+
+  <!-- Bottom Isometric Layer (Raw Data / Storage Lake) -->
+  <g>
+    <polygon points="240,185 325,228 240,271 155,228" fill="url(#layerBot)" stroke="#a855f7" stroke-width="1.6" />
+    <polygon points="240,196 306,228 240,260 174,228" fill="none" stroke="#d8b4fe" stroke-width="1" stroke-dasharray="4 4" opacity="0.65" />
+    <path d="M 195 228 H 285 M 210 238 H 270 M 220 218 H 260" stroke="#d8b4fe" stroke-width="1.4" opacity="0.7" />
+  </g>
+
+  <!-- Rising Data Packets through Isometric Stack -->
+  <circle class="rise-packet" cx="215" cy="175" r="3.2" fill="#00f2fe" />
+  <circle class="rise-packet-2" cx="265" cy="180" r="3" fill="#10b981" />
+  <circle class="rise-packet-3" cx="240" cy="165" r="3.5" fill="#c084fc" />
+
+  <!-- Stack Labels (Subtle HUD Text) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#94a3b8" letter-spacing="1.2">
+    <text x="48" y="114">MODEL / AGENT</text>
+    <text x="48" y="170">FEATURE STORE</text>
+    <text x="48" y="224">DATA LAKE</text>
+    <line x1="118" y1="111" x2="152" y2="118" stroke="#334155" stroke-width="1" />
+    <line x1="128" y1="167" x2="152" y2="173" stroke="#334155" stroke-width="1" />
+    <line x1="118" y1="221" x2="152" y2="228" stroke="#334155" stroke-width="1" />
+  </g>
+
+  <!-- 3. CENTER: STREAMING DATA PIPELINE BRIDGE -->
+  <!-- Base Track Lines -->
+  <path d="M 320 140 C 460 80, 580 95, 755 142" fill="none" stroke="#1e3a5f" stroke-width="4" stroke-linecap="round" opacity="0.65" />
+  <path d="M 325 173 C 480 165, 590 155, 755 168" fill="none" stroke="#1e3a5f" stroke-width="5" stroke-linecap="round" opacity="0.65" />
+  <path d="M 320 206 C 460 255, 580 240, 755 192" fill="none" stroke="#1e3a5f" stroke-width="4" stroke-linecap="round" opacity="0.65" />
+
+  <!-- Animated Glowing Data Streams -->
+  <path d="M 320 140 C 460 80, 580 95, 755 142" fill="none" stroke="url(#pipeCyan)" stroke-width="2.2" stroke-linecap="round" class="flow-fast" />
+  <path d="M 325 173 C 480 165, 590 155, 755 168" fill="none" stroke="url(#pipeViolet)" stroke-width="2.6" stroke-linecap="round" class="flow-mid" />
+  <path d="M 320 206 C 460 255, 580 240, 755 192" fill="none" stroke="url(#pipePink)" stroke-width="2.2" stroke-linecap="round" class="flow-slow" />
+
+  <!-- Pipeline Intermediate Processing Nodes -->
+  <g>
+    <circle cx="455" cy="114" r="7" fill="#060b17" stroke="#38bdf8" stroke-width="2" />
+    <circle cx="455" cy="114" r="2.8" fill="#00f2fe" class="node-pulse" />
+
+    <circle cx="545" cy="165" r="8" fill="#060b17" stroke="#8b5cf6" stroke-width="2" />
+    <circle cx="545" cy="165" r="3.2" fill="#c084fc" class="node-pulse" />
+
+    <circle cx="450" cy="235" r="7" fill="#060b17" stroke="#f472b6" stroke-width="2" />
+    <circle cx="450" cy="235" r="2.8" fill="#ec4899" class="node-pulse" />
+
+    <circle cx="645" cy="150" r="6" fill="#060b17" stroke="#10b981" stroke-width="2" />
+    <circle cx="645" cy="150" r="2.4" fill="#34d399" class="node-pulse" />
+
+    <circle cx="645" cy="190" r="6" fill="#060b17" stroke="#38bdf8" stroke-width="2" />
+    <circle cx="645" cy="190" r="2.4" fill="#7dd3fc" class="node-pulse" />
+  </g>
+
+  <!-- 4. RIGHT-CENTER: QUANTUM AI / NEURAL CORE (Centered at 860, 165) -->
+  <g transform="translate(860, 165)">
+    <!-- Pulsing Core Halo -->
+    <circle class="core-pulse" cx="0" cy="0" r="105" fill="url(#glowCore)" />
+
+    <!-- Outer Rotating HUD Ring (CW) -->
+    <g class="spin-cw-slow" fill="none">
+      <circle cx="0" cy="0" r="112" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="28 14 6 14" opacity="0.65" />
+      <circle cx="0" cy="0" r="98" stroke="#8b5cf6" stroke-width="1" stroke-dasharray="4 12" opacity="0.5" />
+      <!-- Orbiting satellites -->
+      <circle cx="112" cy="0" r="3.5" fill="#00f2fe" stroke="none" />
+      <circle cx="-112" cy="0" r="3" fill="#c084fc" stroke="none" />
+    </g>
+
+    <!-- Inner Rotating HUD Ring (CCW) -->
+    <g class="spin-ccw" fill="none">
+      <circle cx="0" cy="0" r="80" stroke="#ec4899" stroke-width="1.5" stroke-dasharray="34 16 8 16" opacity="0.75" />
+      <circle cx="0" cy="0" r="64" stroke="#10b981" stroke-width="1.2" stroke-dasharray="12 10" opacity="0.65" />
+      <!-- Orbiting satellite -->
+      <circle cx="0" cy="-80" r="3.2" fill="#f472b6" stroke="none" />
+    </g>
+
+    <!-- Radar Sweep -->
+    <g class="spin-cw-fast">
+      <path d="M 0 0 L 0 -96 A 96 96 0 0 1 68 -68 Z" fill="url(#radarSweep)" opacity="0.75" />
+    </g>
+
+    <!-- Core Base Disc -->
+    <circle cx="0" cy="0" r="46" fill="#070d1c" stroke="url(#coreFill)" stroke-width="2.4" />
+    <circle cx="0" cy="0" r="36" fill="url(#coreFill)" opacity="0.22" />
+
+    <!-- Internal Neural / Synaptic Mesh Hexagon -->
+    <polygon points="0,-30 26,-15 26,15 0,30 -26,15 -26,-15" fill="none" stroke="#00f2fe" stroke-width="1.8" opacity="0.9" />
+    <g stroke="#7dd3fc" stroke-width="1.2" opacity="0.85">
+      <line x1="0" y1="-30" x2="0" y2="30" />
+      <line x1="-26" y1="-15" x2="26" y2="15" />
+      <line x1="-26" y1="15" x2="26" y2="-15" />
+    </g>
+    <!-- Synaptic Nodes -->
+    <circle cx="0" cy="0" r="6" fill="#ffffff" />
+    <circle cx="0" cy="-30" r="3.5" fill="#00f2fe" />
+    <circle cx="26" cy="-15" r="3.5" fill="#c084fc" />
+    <circle cx="26" cy="15" r="3.5" fill="#ec4899" />
+    <circle cx="0" cy="30" r="3.5" fill="#10b981" />
+    <circle cx="-26" cy="15" r="3.5" fill="#38bdf8" />
+    <circle cx="-26" cy="-15" r="3.5" fill="#a855f7" />
+
+    <!-- Core Label -->
+    <text x="0" y="136" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#7dd3fc" letter-spacing="2" opacity="0.85">AI / ML INFERENCE ENGINE</text>
+  </g>
+
+  <!-- 5. FAR RIGHT: HOLOGRAPHIC OUTPUT / INSIGHTS CARDS -->
+  <!-- Output Lines from Core to Right Nodes -->
+  <g stroke="#38bdf8" stroke-width="1.4" fill="none" opacity="0.6">
+    <path d="M 965 135 L 1005 115 L 1045 115" stroke-dasharray="4 4" />
+    <path d="M 972 165 L 1015 165 L 1045 165" stroke-dasharray="4 4" />
+    <path d="M 965 195 L 1005 215 L 1045 215" stroke-dasharray="4 4" />
+  </g>
+
+  <!-- Card 1: Model Accuracy / Metrics -->
+  <g class="float-card-1">
+    <rect x="1045" y="92" width="115" height="44" rx="6" fill="#0b1528" stroke="#38bdf8" stroke-width="1.2" opacity="0.92" />
+    <text x="1055" y="108" font-family="ui-monospace, monospace" font-size="8.5" fill="#7dd3fc">MODEL EVAL</text>
+    <text x="1055" y="124" font-family="ui-monospace, monospace" font-size="12" font-weight="bold" fill="#ffffff">99.4% F1</text>
+    <circle cx="1148" cy="102" r="3" fill="#10b981" />
+  </g>
+
+  <!-- Card 2: Pipeline Throughput -->
+  <g class="float-card-2">
+    <rect x="1045" y="144" width="115" height="44" rx="6" fill="#0b1528" stroke="#a855f7" stroke-width="1.2" opacity="0.92" />
+    <text x="1055" y="160" font-family="ui-monospace, monospace" font-size="8.5" fill="#d8b4fe">STREAM ETL</text>
+    <text x="1055" y="176" font-family="ui-monospace, monospace" font-size="12" font-weight="bold" fill="#ffffff">12.8k /s</text>
+    <circle cx="1148" cy="154" r="3" fill="#00f2fe" />
+  </g>
+
+  <!-- Card 3: Deployment / Agent Status -->
+  <g class="float-card-3">
+    <rect x="1045" y="196" width="115" height="44" rx="6" fill="#0b1528" stroke="#ec4899" stroke-width="1.2" opacity="0.92" />
+    <text x="1055" y="212" font-family="ui-monospace, monospace" font-size="8.5" fill="#f9a8d4">PIPELINE</text>
+    <text x="1055" y="228" font-family="ui-monospace, monospace" font-size="11.5" font-weight="bold" fill="#ffffff">LIVE · SYNC</text>
+    <circle cx="1148" cy="206" r="3" fill="#f472b6" />
+  </g>
+
+  <!-- 6. BOTTOM: LIVE TELEMETRY SPECTRUM & ANALYTICS WAVEFORM -->
+  <!-- Baseline -->
+  <line x1="28" y1="314" x2="1172" y2="314" stroke="#1e3a5f" stroke-width="1.2" opacity="0.8" />
+
+  <!-- Animated Telemetry Bars -->
+  <g fill="#38bdf8" opacity="0.75">
+    <rect class="bar-anim" style="animation-delay:0.1s" x="60" y="292" width="6" height="22" rx="2" />
+    <rect class="bar-anim" style="animation-delay:0.4s" x="76" y="286" width="6" height="28" rx="2" fill="#00f2fe" />
+    <rect class="bar-anim" style="animation-delay:0.8s" x="92" y="296" width="6" height="18" rx="2" />
+    <rect class="bar-anim" style="animation-delay:0.3s" x="108" y="282" width="6" height="32" rx="2" fill="#10b981" />
+    <rect class="bar-anim" style="animation-delay:1.1s" x="124" y="290" width="6" height="24" rx="2" />
+    <rect class="bar-anim" style="animation-delay:0.6s" x="140" y="278" width="6" height="36" rx="2" fill="#c084fc" />
+
+    <rect class="bar-anim" style="animation-delay:0.9s" x="360" y="294" width="6" height="20" rx="2" fill="#10b981" />
+    <rect class="bar-anim" style="animation-delay:0.2s" x="376" y="284" width="6" height="30" rx="2" fill="#00f2fe" />
+    <rect class="bar-anim" style="animation-delay:0.7s" x="392" y="290" width="6" height="24" rx="2" />
+    <rect class="bar-anim" style="animation-delay:1.3s" x="408" y="278" width="6" height="36" rx="2" fill="#8b5cf6" />
+    <rect class="bar-anim" style="animation-delay:0.5s" x="424" y="286" width="6" height="28" rx="2" />
+
+    <rect class="bar-anim" style="animation-delay:1.0s" x="720" y="288" width="6" height="26" rx="2" />
+    <rect class="bar-anim" style="animation-delay:0.3s" x="736" y="280" width="6" height="34" rx="2" fill="#f472b6" />
+    <rect class="bar-anim" style="animation-delay:0.8s" x="752" y="292" width="6" height="22" rx="2" fill="#00f2fe" />
+    <rect class="bar-anim" style="animation-delay:0.1s" x="768" y="284" width="6" height="30" rx="2" />
+    <rect class="bar-anim" style="animation-delay:1.2s" x="784" y="290" width="6" height="24" rx="2" fill="#10b981" />
+
+    <rect class="bar-anim" style="animation-delay:0.6s" x="1010" y="286" width="6" height="28" rx="2" fill="#c084fc" />
+    <rect class="bar-anim" style="animation-delay:0.2s" x="1026" y="294" width="6" height="20" rx="2" />
+    <rect class="bar-anim" style="animation-delay:0.9s" x="1042" y="282" width="6" height="32" rx="2" fill="#00f2fe" />
+    <rect class="bar-anim" style="animation-delay:0.4s" x="1058" y="290" width="6" height="24" rx="2" fill="#ec4899" />
+    <rect class="bar-anim" style="animation-delay:1.1s" x="1074" y="296" width="6" height="18" rx="2" />
+  </g>
+
+  <!-- Continuous Glowing Analytics Waveform -->
+  <path class="wave-dash" d="M 40 304 Q 110 276 180 304 T 320 304 T 460 304 T 600 304 T 740 304 T 880 304 T 1020 304 T 1160 304" fill="none" stroke="#00f2fe" stroke-width="1.8" opacity="0.75" />
+
+  <!-- Bottom HUD Status Text -->
+  <text x="42" y="330" font-family="ui-monospace, monospace" font-size="8.5" fill="#64748b" letter-spacing="1.4">SYSTEM://DATA_PIPELINE · NEURAL_CORE · REAL-TIME_TELEMETRY</text>
+</svg>
