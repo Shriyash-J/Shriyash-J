@@ -1,3 +1,10 @@
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="header-night.svg" />
+    <img src="header.svg" width="900" alt="Living Scene Banner" />
+  </picture>
+</div>
+
 # Hi, I'm Shriyash Joshi 👋
 
 **Aspiring AI/ML Engineer · Data Science & Data Engineering**
@@ -17,3 +24,12 @@ I build end-to-end projects that go from raw data to working systems. Currently 
 ### 📫 How to Reach Me
 
 [LinkedIn](https://www.linkedin.com/in/shriyash-joshi/) · [Email](srjoshi2005@gmail.com) · [Portfolio](your-link)
+
+
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="garden-footer-night.svg" />
+    <img src="garden-footer.svg" width="900" alt="Seasonal Garden" />
+  </picture>
+</div>
