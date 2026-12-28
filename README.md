@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/garden-footer-night.svg" />
-    <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/garden-footer.svg" width="900" alt="Seasonal Garden Footer" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sky-night.svg" />
+    <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sky.svg" width="900" alt="Weather Sky Strip — Pune" />
   </picture>
 </div>
 
