@@ -4,31 +4,36 @@
 </div>
 
 
-# Hi, I'm Shriyash Joshi 👋
+<h1 align="center">Hi, I'm Shriyash Joshi 👋</h1>
 
-**Aspiring AI/ML Engineer · Data Science & Data Engineering**
+<p align="center">
+  <b>Turning raw data into resilient pipelines, intelligent models, and deployable systems.</b><br/>
+  <sub>Aspiring AI/ML Engineer • Data Science • Big Data Analytics</sub>
+</p>
 
-I build end-to-end projects that go from raw data to working systems. Currently focused on [your current focus, e.g., "RAG pipelines and model evaluation"].
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+    <img src="https://img.shields.io/badge/LinkedIn-2D1B4E?style=for-the-badge&logo=linkedin&logoColor=FF8C42" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR-EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-2D1B4E?style=for-the-badge&logo=gmail&logoColor=FF8C42" alt="Email" />
+  </a>
+  <a href="https://github.com/Shriyash-J">
+    <img src="https://img.shields.io/badge/Portfolio-2D1B4E?style=for-the-badge&logo=github&logoColor=FF8C42" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
-### 🔭 What I'm Working On
+### `> whoami`
 
-- **Towards v2.0** — Our project help user to manage their tasks , analyze their consistency and track their habit streaks. 
-
-### 🛠️ Tech Stack
-
-`Python` `PyTorch` `SQL` `Docker` `Pandas` `Scikit-learn`
-
-### 📫 How to Reach Me
-
-[LinkedIn](https://www.linkedin.com/in/shriyash-joshi/) · [Email](srjoshi2005@gmail.com) · [Portfolio](your-link)
-
-
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="garden-footer-night.svg" />
-    <img src="garden-footer.svg" width="900" alt="Seasonal Garden" />
-  </picture>
-</div>
+```yaml
+name: Shriyash Joshi
+role: PGCP-BDA Candidate @ C-DAC Kharghar | B.Tech AI & DS
+location: Navi Mumbai, India
+philosophy: "Let the action dictate the thought — ship fast, measure everything."
+currently_exploring:
+  - Distributed Big Data systems (Apache Spark, Kafka, Hive)
+  - Cloud-native ETL & serverless architectures on AWS
+  - Computer Vision & Small Target Detection (YOLO-Wavelet)
+fun_fact: When I'm not tuning models or debugging Docker, you'll find me out on a long highway ride or reading Murakami.
