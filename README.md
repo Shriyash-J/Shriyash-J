@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="[https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sunset-header.svg](https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sunset-header.svg)" width="100%" style="border-radius: 12px;" alt="Live Sunset, Mountains, Sea and Jumping Dolphins" />
+  <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/sunset-header.svg" width="100%" style="border-radius: 12px;" alt="Live Sunset, Mountains, Sea and Jumping Dolphins" />
 </div>
+
 
 <h1 align="center">Hi, I'm Shriyash Joshi 👋</h1>
 
@@ -10,14 +11,14 @@
 </p>
 
 <p align="center">
-  <a href="[https://linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)">
-    <img src="[https://img.shields.io/badge/LinkedIn-2D1B4E?style=for-the-badge&logo=linkedin&logoColor=FF8C42](https://img.shields.io/badge/LinkedIn-2D1B4E?style=for-the-badge&logo=linkedin&logoColor=FF8C42)" alt="LinkedIn" />
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+    <img src="https://img.shields.io/badge/LinkedIn-2D1B4E?style=for-the-badge&logo=linkedin&logoColor=FF8C42" alt="LinkedIn" />
   </a>
   <a href="mailto:YOUR-EMAIL@example.com">
-    <img src="[https://img.shields.io/badge/Email-2D1B4E?style=for-the-badge&logo=gmail&logoColor=FF8C42](https://img.shields.io/badge/Email-2D1B4E?style=for-the-badge&logo=gmail&logoColor=FF8C42)" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-2D1B4E?style=for-the-badge&logo=gmail&logoColor=FF8C42" alt="Email" />
   </a>
-  <a href="[https://github.com/Shriyash-J](https://github.com/Shriyash-J)">
-    <img src="[https://img.shields.io/badge/GitHub-2D1B4E?style=for-the-badge&logo=github&logoColor=FF8C42](https://img.shields.io/badge/GitHub-2D1B4E?style=for-the-badge&logo=github&logoColor=FF8C42)" alt="GitHub" />
+  <a href="https://github.com/Shriyash-J">
+    <img src="https://img.shields.io/badge/GitHub-2D1B4E?style=for-the-badge&logo=github&logoColor=FF8C42" alt="GitHub" />
   </a>
 </p>
 
