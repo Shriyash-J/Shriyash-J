@@ -1,0 +1,20 @@
+name: Living scene
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"   # Runs every 3 hours
+  workflow_dispatch:          # Allows you to run it manually
+
+permissions:
+  contents: write
+
+jobs:
+  scene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: yuki4266/living-scene@v1
+        with:
+          lat: " 18.5204"          # Replace with YOUR latitude
+          lon: "73.8785"         # Replace with YOUR longitude
+          tz: Asia/Kolkata  # Replace with YOUR timezone
