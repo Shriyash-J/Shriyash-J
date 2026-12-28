@@ -29,11 +29,11 @@
 
 ```yaml
 name: Shriyash Joshi
-role: PGCP-BDA @ C-DAC Kharghar | B.Tech AI & DS
-location: Navi Mumbai, India
-focus: [AI/ML, Big Data Analytics, Cloud Data Engineering (AWS)]
-philosophy: "Let the action dictate the thought — ship fast, measure everything."
-open_to: Fresher roles in Data Science, AI/ML & Big Data Engineering
+education: PGCP-BDA @ C-DAC Kharghar | B.Tech AI & DS
+location: Pune, India
+focus: [AI/ML, Big Data Analytics, Cloud computing (AWS),  Data Engineering , Data Scientist]
+philosophy: "Always have a hunger to learn new things and love the machines"
+open_to: Fresher roles in Data Science, AI/ML Engineering , Big Data analytics and Engineering
 ```
 
 ### `> 02_skills.yml`
