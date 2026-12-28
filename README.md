@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/neural-header.svg" width="100%" alt="Animated Sunset at Sea Header" />
+  <img src="https://raw.githubusercontent.com/Shriyash-J/Shriyash-J/main/aurora-header.svg" width="100%" alt="Animated Sunset at Sea Header" />
 </div>
 
 
