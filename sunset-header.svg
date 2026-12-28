@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="auto">
+  <defs>
+    <!-- Sunset Sky Gradient -->
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#140726" />
+      <stop offset="35%" stop-color="#4a1942" />
+      <stop offset="65%" stop-color="#b83b3b" />
+      <stop offset="85%" stop-color="#f08a4b" />
+      <stop offset="100%" stop-color="#ffd07b" />
+    </linearGradient>
+
+    <!-- Sun Glow -->
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3b0" stop-opacity="1" />
+      <stop offset="40%" stop-color="#ff9f43" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#ff9f43" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Ocean Gradient -->
+    <linearGradient id="sea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5c2747" />
+      <stop offset="30%" stop-color="#2c1638" />
+      <stop offset="100%" stop-color="#0b0514" />
+    </linearGradient>
+
+    <!-- Mountain Gradients -->
+    <linearGradient id="mountBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a1238" />
+      <stop offset="100%" stop-color="#12071c" />
+    </linearGradient>
+    <linearGradient id="mountFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#170a24" />
+      <stop offset="100%" stop-color="#090310" />
+    </linearGradient>
+
+    <style>
+      /* Sun gentle bobbing/sinking */
+      .sun-group {
+        animation: sunMove 8s ease-in-out infinite alternate;
+        transform-origin: 780px 220px;
+      }
+      @keyframes sunMove {
+        0% { transform: translateY(0px) scale(1); }
+        100% { transform: translateY(14px) scale(1.03); }
+      }
+
+      /* Wave horizontal drift */
+      .wave-1 { animation: waveMove 7s linear infinite; }
+      .wave-2 { animation: waveMove 11s linear infinite reverse; }
+      .wave-3 { animation: waveMove 15s linear infinite; }
+
+      @keyframes waveMove {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-600px); }
+      }
+
+      /* Water shimmer */
+      .shimmer {
+        animation: shimmerFade 3s ease-in-out infinite alternate;
+      }
+      @keyframes shimmerFade {
+        0% { opacity: 0.35; }
+        100% { opacity: 0.85; }
+      }
+
+      /* Birds flying */
+      .bird {
+        animation: fly 14s linear infinite;
+      }
+      @keyframes fly {
+        0% { transform: translate(0px, 0px); opacity: 0; }
+        10% { opacity: 0.8; }
+        90% { opacity: 0.8; }
+        100% { transform: translate(260px, -40px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Sky Background -->
+  <rect width="1200" height="230" fill="url(#sky)" />
+
+  <!-- Faint Stars in Upper Sky -->
+  <g fill="#ffffff" opacity="0.45">
+    <circle cx="120" cy="45" r="1.2" />
+    <circle cx="250" cy="80" r="1" />
+    <circle cx="420" cy="35" r="1.4" />
+    <circle cx="620" cy="60" r="1" />
+    <circle cx="950" cy="40" r="1.2" />
+    <circle cx="1080" cy="90" r="1" />
+    <circle cx="850" cy="75" r="1.1" />
+  </g>
+
+  <!-- Sun & Glow -->
+  <g class="sun-group">
+    <circle cx="780" cy="220" r="150" fill="url(#sunGlow)" />
+    <circle cx="780" cy="220" r="62" fill="#fff2a6" />
+    <circle cx="780" cy="220" r="54" fill="#ffae42" opacity="0.7" />
+  </g>
+
+  <!-- Flying Birds -->
+  <g stroke="#1b0a26" stroke-width="2.2" fill="none" stroke-linecap="round">
+    <path class="bird" style="animation-delay: 0s;" d="M 520 130 Q 530 122 540 130 Q 550 122 560 130" />
+    <path class="bird" style="animation-delay: 4s;" d="M 460 150 Q 468 144 476 150 Q 484 144 492 150" />
+    <path class="bird" style="animation-delay: 8s;" d="M 560 110 Q 567 105 574 110 Q 581 105 588 110" />
+  </g>
+
+  <!-- Mountain on the Left Side (Layered) -->
+  <!-- Back Mountain Layer -->
+  <path d="M 0 230 L 0 110 L 110 150 L 230 75 L 360 170 L 470 140 L 580 230 Z" fill="url(#mountBack)" opacity="0.9" />
+  <!-- Front Mountain Layer -->
+  <path d="M 0 230 L 0 155 L 90 175 L 210 105 L 340 195 L 430 175 L 520 230 Z" fill="url(#mountFront)" />
+
+  <!-- Ocean Base -->
+  <rect x="0" y="230" width="1200" height="130" fill="url(#sea)" />
+
+  <!-- Sun Reflection on Water -->
+  <g class="shimmer" fill="#ffcf75">
+    <ellipse cx="780" cy="242" rx="58" ry="4" opacity="0.8" />
+    <ellipse cx="780" cy="256" rx="44" ry="3.5" opacity="0.7" />
+    <ellipse cx="780" cy="272" rx="32" ry="3" opacity="0.6" />
+    <ellipse cx="780" cy="290" rx="22" ry="2.5" opacity="0.5" />
+    <ellipse cx="780" cy="308" rx="14" ry="2" opacity="0.4" />
+  </g>
+
+  <!-- Animated Waves (Repeating pattern across 2x width for seamless loop) -->
+  <!-- Wave Layer 1 (Back) -->
+  <g class="wave-1">
+    <path d="M 0 250 Q 75 238 150 250 T 300 250 T 450 250 T 600 250 T 750 250 T 900 250 T 1050 250 T 1200 250 T 1350 250 T 1500 250 T 1650 250 T 1800 250 L 1800 360 L 0 360 Z" fill="#3b1a3e" opacity="0.75" />
+  </g>
+
+  <!-- Wave Layer 2 (Middle) -->
+  <g class="wave-2">
+    <path d="M 0 272 Q 100 258 200 272 T 400 272 T 600 272 T 800 272 T 1000 272 T 1200 272 T 1400 272 T 1600 272 T 1800 272 L 1800 360 L 0 360 Z" fill="#23102e" opacity="0.85" />
+  </g>
+
+  <!-- Wave Layer 3 (Front) -->
+  <g class="wave-3">
+    <path d="M 0 296 Q 120 282 240 296 T 480 296 T 720 296 T 960 296 T 1200 296 T 1440 296 T 1680 296 T 1800 296 L 1800 360 L 0 360 Z" fill="#12061c" opacity="0.95" />
+  </g>
+
+  <!-- Subtle Wave Highlights -->
+  <g stroke="#ff9a56" stroke-width="1.2" fill="none" opacity="0.35">
+    <path d="M 680 246 Q 730 240 780 246" />
+    <path d="M 720 266 Q 780 260 840 266" />
+    <path d="M 740 286 Q 780 282 820 286" />
+  </g>
+</svg>
