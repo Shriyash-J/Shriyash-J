@@ -31,7 +31,7 @@ name: Shriyash Joshi
 education: PGCP-BDA @ C-DAC Kharghar | B.Tech AI & DS
 location: Pune, India
 focus: [AI/ML, Big Data Analytics, Cloud Computing (AWS), Data Engineering, Data Science]
-philosophy: "Always have a hunger to learn new things and love the machines"
+philosophy: "Always have a hunger to learn new things and to make the life interesting love the machines"
 open_to: Fresher roles in Data Science, AI/ML Engineering, Big Data Analytics & Engineering
 ```
 
@@ -40,10 +40,10 @@ open_to: Fresher roles in Data Science, AI/ML Engineering, Big Data Analytics & 
 ```yaml
 skills:
   languages:    [Python, SQL, Java, C, Linux Shell, HTML/CSS/JS]
-  big_data:     [Apache Spark, Apache Kafka, Apache Hive]
-  ai_and_ml:    [TensorFlow, Scikit-learn, YOLOv11, LSTM, NLP, RAG, Time-Series]
+  big_data:     [Hadoop Ecosystem, Apache Spark, Apache Kafka, Airflow]
+  ai_and_ml:    [Supervised , Unsuperbised, TensorFlow, Scikit-learn, YOLOv11, LSTM, NLP, RAG, Time-Series]
   data_tools:   [Pandas, NumPy, Matplotlib, Seaborn]
-  cloud_devops: [AWS (EC2, S3, Lambda, DynamoDB, VPC), Docker, Nginx, Gunicorn, Git]
+  cloud_devops: [AWS (EC2, S3, Lambda, DynamoDB, VPC), Docker, Databeicks, Git]
   databases:    [PostgreSQL, MySQL, SQLite]
   frameworks:   [FastAPI, Flask, Streamlit]
 ```
